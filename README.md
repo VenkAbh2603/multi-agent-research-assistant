@@ -14,6 +14,30 @@ A Python application where multiple AI agents collaborate to research any topic 
 - **Professional Reports**: Generates well-organized Markdown reports with executive summaries and inline citations
 - **Graceful Error Handling**: Continues even if individual research queries fail
 
+## What Makes This Unique
+
+This Multi-Agent Research Assistant stands out from other AI research tools in several key ways:
+
+1. **True Multi-Agent Collaboration**: Unlike single-prompt AI tools, this uses three specialized agents (Planner, Researcher, Synthesizer) that work together, each optimized for their specific task.
+
+2. **Built-in Google Search Grounding**: Leverages Gemini's native Google Search integration for live web research without requiring external API keys or additional services.
+
+3. **Parallel Research Execution**: Researches multiple sub-questions simultaneously using asyncio, significantly reducing total research time compared to sequential approaches.
+
+4. **Dual Interface Options**: Provides both a command-line interface for power users and a modern Streamlit web UI with real-time progress tracking.
+
+5. **Context-Aware Follow-ups**: Conversation memory allows users to ask follow-up questions that maintain context from previous research, enabling deeper exploration of topics.
+
+6. **Free Tier Compatible**: Designed to work with Gemini's free tier using gemini-3.6-flash, making it accessible without requiring paid API subscriptions.
+
+7. **Robust Citation Extraction**: Attempts multiple methods to extract citations from Gemini's grounding metadata, with fallbacks to URL extraction from response text.
+
+8. **Professional PDF Export**: Converts Markdown reports to professionally formatted PDFs with Unicode character support and proper formatting.
+
+9. **Graceful Degradation**: If individual research queries fail, the system continues and notes the error in the final report rather than crashing.
+
+10. **Type-Safe Architecture**: Built with Python type hints, dataclasses, and proper error handling for maintainability and reliability.
+
 ## Tech Stack
 
 - Python 3.11+
